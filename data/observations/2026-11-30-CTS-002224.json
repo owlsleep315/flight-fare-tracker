@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-11-30-CTS-002224",
+  "date": "2026-11-30",
+  "observedAt": "2026-11-30T00:22:24.320Z",
+  "timePrecision": "second",
+  "origin": "ICN",
+  "destination": "CTS",
+  "status": "ok",
+  "provenance": "skyscanner-monthly",
+  "coverage": "returned-candidates",
+  "source": "Skyscanner",
+  "evidence": [
+    "data/evidence/2026-11-30-CTS-002224-KRW.json",
+    "data/evidence/2026-11-30-CTS-002224-JPY.json"
+  ],
+  "quotes": [
+    {
+      "id": "{bl}:202611271146*D*ICN*CTS*20270113*agod*7C|202611271146*D*CTS*ICN*20270125*agod*WE",
+      "departure": "2027-01-13",
+      "return": "2027-01-25",
+      "direct": true,
+      "airlines": [
+        "제주항공",
+        "Parata Air"
+      ],
+      "prices": {
+        "KRW": 394945,
+        "JPY": 47173
+      },
+      "baggage": "unknown",
+      "links": {
+        "KRW": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-01-13&cabinclass=economy&inboundDate=2027-01-25&locale=ko-KR&currency=KRW&market=KR",
+        "JPY": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-01-13&cabinclass=economy&inboundDate=2027-01-25&locale=ko-KR&currency=JPY&market=KR"
+      }
+    },
+    {
+      "id": "{bl}:202611291518*D*ICN*CTS*20270107*oltr*7C|202611291518*D*CTS*ICN*20270115*oltr*WE",
+      "departure": "2027-01-07",
+      "return": "2027-01-15",
+      "direct": true,
+      "airlines": [
+        "제주항공",
+        "Parata Air"
+      ],
+      "prices": {
+        "KRW": 410196,
+        "JPY": 48995
+      },
+      "baggage": "unknown",
+      "links": {
+        "KRW": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-01-07&cabinclass=economy&inboundDate=2027-01-15&locale=ko-KR&currency=KRW&market=KR",
+        "JPY": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-01-07&cabinclass=economy&inboundDate=2027-01-15&locale=ko-KR&currency=JPY&market=KR"
+      }
+    },
+    {
+      "id": "{bl}:202611281112*D*ICN*CTS*20270120*oltr*WE|202611281112*D*CTS*ICN*20270120*oltr*7C",
+      "departure": "2027-01-20",
+      "return": "2027-01-20",
+      "direct": true,
+      "airlines": [
+        "Parata Air",
+        "제주항공"
+      ],
+      "prices": {
+        "KRW": 410721,
+        "JPY": 49058
+      },
+      "baggage": "unknown",
+      "links": {
+        "KRW": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-01-20&cabinclass=economy&inboundDate=2027-01-20&locale=ko-KR&currency=KRW&market=KR",
+        "JPY": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-01-20&cabinclass=economy&inboundDate=2027-01-20&locale=ko-KR&currency=JPY&market=KR"
+      }
+    },
+    {
+      "id": "{bl}:202611291204*D*ICN*CTS*20270106*skap*WE|202611291204*D*CTS*ICN*20270114*skap*WE",
+      "departure": "2027-01-06",
+      "return": "2027-01-14",
+      "direct": true,
+      "airlines": [
+        "Parata Air"
+      ],
+      "prices": {
+        "KRW": 412197,
+        "JPY": 49234
+      },
+      "baggage": "unknown",
+      "links": {
+        "KRW": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-01-06&cabinclass=economy&inboundDate=2027-01-14&locale=ko-KR&currency=KRW&market=KR",
+        "JPY": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-01-06&cabinclass=economy&inboundDate=2027-01-14&locale=ko-KR&currency=JPY&market=KR"
+      }
+    },
+    {
+      "id": "{bl}:202611291421*D*ICN*CTS*20270106*skap*WE|202611291421*D*CTS*ICN*20270112*skap*7C",
+      "departure": "2027-01-06",
+      "return": "2027-01-12",
+      "direct": true,
+      "airlines": [
+        "Parata Air",
+        "제주항공"
+      ],
+      "prices": {
+        "KRW": 415440,
+        "JPY": 49621
+      },
+      "baggage": "unknown",
+      "links": {
+        "KRW": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-01-06&cabinclass=economy&inboundDate=2027-01-12&locale=ko-KR&currency=KRW&market=KR",
+        "JPY": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-01-06&cabinclass=economy&inboundDate=2027-01-12&locale=ko-KR&currency=JPY&market=KR"
+      }
+    },
+    {
+      "id": "{bl}:202611271146*D*ICN*CTS*20270113*agod*7C|202611271146*D*CTS*ICN*20270126*agod*WE",
+      "departure": "2027-01-13",
+      "return": "2027-01-26",
+      "direct": true,
+      "airlines": [
+        "제주항공",
+        "Parata Air"
+      ],
+      "prices": {
+        "KRW": 421604,
+        "JPY": 50357
+      },
+      "baggage": "unknown",
+      "links": {
+        "KRW": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-01-13&cabinclass=economy&inboundDate=2027-01-26&locale=ko-KR&currency=KRW&market=KR",
+        "JPY": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-01-13&cabinclass=economy&inboundDate=2027-01-26&locale=ko-KR&currency=JPY&market=KR"
+      }
+    },
+    {
+      "id": "{bl}:202611281334*D*ICN*CTS*20270113*oltr*WE|202611281334*D*CTS*ICN*20270131*oltr*WE",
+      "departure": "2027-01-13",
+      "return": "2027-01-31",
+      "direct": true,
+      "airlines": [
+        "Parata Air"
+      ],
+      "prices": {
+        "KRW": 422203,
+        "JPY": 50429
+      },
+      "baggage": "unknown",
+      "links": {
+        "KRW": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-01-13&cabinclass=economy&inboundDate=2027-01-31&locale=ko-KR&currency=KRW&market=KR",
+        "JPY": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-01-13&cabinclass=economy&inboundDate=2027-01-31&locale=ko-KR&currency=JPY&market=KR"
+      }
+    },
+    {
+      "id": "{bl}:202611291345*D*ICN*CTS*20270119*oltr*WE|202611291345*D*CTS*ICN*20270121*oltr*WE",
+      "departure": "2027-01-19",
+      "return": "2027-01-21",
+      "direct": true,
+      "airlines": [
+        "Parata Air"
+      ],
+      "prices": {
+        "KRW": 422597,
+        "JPY": 50476
+      },
+      "baggage": "unknown",
+      "links": {
+        "KRW": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-01-19&cabinclass=economy&inboundDate=2027-01-21&locale=ko-KR&currency=KRW&market=KR",
+        "JPY": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-01-19&cabinclass=economy&inboundDate=2027-01-21&locale=ko-KR&currency=JPY&market=KR"
+      }
+    }
+  ]
+}
