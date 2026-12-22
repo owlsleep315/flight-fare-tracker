@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-22-NGO-2027-02-001144",
+  "date": "2026-12-22",
+  "observedAt": "2026-12-22T00:11:44.702Z",
+  "timePrecision": "second",
+  "origin": "ICN",
+  "destination": "NGO",
+  "status": "ok",
+  "provenance": "skyscanner-monthly",
+  "coverage": "returned-candidates",
+  "source": "Skyscanner",
+  "searchMonth": "2027-02",
+  "collectionScope": "jan-feb-2027",
+  "crossMonthCoverage": "not-queried",
+  "evidence": [
+    "data/evidence/2026-12-22-NGO-2027-02-001144-KRW.json",
+    "data/evidence/2026-12-22-NGO-2027-02-001144-JPY.json"
+  ],
+  "quotes": [
+    {
+      "id": "{bl}:202612212240*D*ICN*NGO*20270217*wpm_*7C|202612212240*D*NGO*ICN*20270218*wpm_*7C",
+      "departure": "2027-02-17",
+      "return": "2027-02-18",
+      "direct": true,
+      "airlines": [
+        "제주항공"
+      ],
+      "prices": {
+        "KRW": 290106,
+        "JPY": 35153
+      },
+      "baggage": "unknown",
+      "links": {
+        "KRW": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=NGO&outboundDate=2027-02-17&cabinclass=economy&inboundDate=2027-02-18&locale=ko-KR&currency=KRW&market=KR",
+        "JPY": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=NGO&outboundDate=2027-02-17&cabinclass=economy&inboundDate=2027-02-18&locale=ko-KR&currency=JPY&market=KR"
+      }
+    },
+    {
+      "id": "{bl}:202612212324*D*ICN*NGO*20270216*wpm_*7C|202612212324*D*NGO*ICN*20270217*wpm_*7C",
+      "departure": "2027-02-16",
+      "return": "2027-02-17",
+      "direct": true,
+      "airlines": [
+        "제주항공"
+      ],
+      "prices": {
+        "KRW": 290106,
+        "JPY": 35153
+      },
+      "baggage": "unknown",
+      "links": {
+        "KRW": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=NGO&outboundDate=2027-02-16&cabinclass=economy&inboundDate=2027-02-17&locale=ko-KR&currency=KRW&market=KR",
+        "JPY": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=NGO&outboundDate=2027-02-16&cabinclass=economy&inboundDate=2027-02-17&locale=ko-KR&currency=JPY&market=KR"
+      }
+    },
+    {
+      "id": "{bl}:202612211637*D*ICN*NGO*20270210*trkr*LJ|202612211637*D*NGO*ICN*20270217*trkr*TW",
+      "departure": "2027-02-10",
+      "return": "2027-02-17",
+      "direct": true,
+      "airlines": [
+        "진에어",
+        "Trinity Airways"
+      ],
+      "prices": {
+        "KRW": 292294,
+        "JPY": 35419
+      },
+      "baggage": "unknown",
+      "links": {
+        "KRW": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=NGO&outboundDate=2027-02-10&cabinclass=economy&inboundDate=2027-02-17&locale=ko-KR&currency=KRW&market=KR",
+        "JPY": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=NGO&outboundDate=2027-02-10&cabinclass=economy&inboundDate=2027-02-17&locale=ko-KR&currency=JPY&market=KR"
+      }
+    },
+    {
+      "id": "{bl}:202612211717*D*ICN*NGO*20270210*wpm_*LJ|202612211717*D*NGO*ICN*20270216*wpm_*7C",
+      "departure": "2027-02-10",
+      "return": "2027-02-16",
+      "direct": true,
+      "airlines": [
+        "진에어",
+        "제주항공"
+      ],
+      "prices": {
+        "KRW": 293395,
+        "JPY": 35552
+      },
+      "baggage": "unknown",
+      "links": {
+        "KRW": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=NGO&outboundDate=2027-02-10&cabinclass=economy&inboundDate=2027-02-16&locale=ko-KR&currency=KRW&market=KR",
+        "JPY": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=NGO&outboundDate=2027-02-10&cabinclass=economy&inboundDate=2027-02-16&locale=ko-KR&currency=JPY&market=KR"
+      }
+    },
+    {
+      "id": "{bl}:202612212131*D*ICN*NGO*20270203*wpm_*7C|202612212131*D*NGO*ICN*20270204*wpm_*7C",
+      "departure": "2027-02-03",
+      "return": "2027-02-04",
+      "direct": true,
+      "airlines": [
+        "제주항공"
+      ],
+      "prices": {
+        "KRW": 293395,
+        "JPY": 35552
+      },
+      "baggage": "unknown",
+      "links": {
+        "KRW": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=NGO&outboundDate=2027-02-03&cabinclass=economy&inboundDate=2027-02-04&locale=ko-KR&currency=KRW&market=KR",
+        "JPY": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=NGO&outboundDate=2027-02-03&cabinclass=economy&inboundDate=2027-02-04&locale=ko-KR&currency=JPY&market=KR"
+      }
+    },
+    {
+      "id": "{bl}:202612211611*D*ICN*NGO*20270210*wpm_*LJ|202612211611*D*NGO*ICN*20270218*wpm_*7C",
+      "departure": "2027-02-10",
+      "return": "2027-02-18",
+      "direct": true,
+      "airlines": [
+        "진에어",
+        "제주항공"
+      ],
+      "prices": {
+        "KRW": 293395,
+        "JPY": 35552
+      },
+      "baggage": "unknown",
+      "links": {
+        "KRW": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=NGO&outboundDate=2027-02-10&cabinclass=economy&inboundDate=2027-02-18&locale=ko-KR&currency=KRW&market=KR",
+        "JPY": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=NGO&outboundDate=2027-02-10&cabinclass=economy&inboundDate=2027-02-18&locale=ko-KR&currency=JPY&market=KR"
+      }
+    },
+    {
+      "id": "{bl}:202612202148*D*ICN*NGO*20270210*wpm_*LJ|202612202148*D*NGO*ICN*20270226*wpm_*7C",
+      "departure": "2027-02-10",
+      "return": "2027-02-26",
+      "direct": true,
+      "airlines": [
+        "진에어",
+        "제주항공"
+      ],
+      "prices": {
+        "KRW": 295526,
+        "JPY": 35810
+      },
+      "baggage": "unknown",
+      "links": {
+        "KRW": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=NGO&outboundDate=2027-02-10&cabinclass=economy&inboundDate=2027-02-26&locale=ko-KR&currency=KRW&market=KR",
+        "JPY": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=NGO&outboundDate=2027-02-10&cabinclass=economy&inboundDate=2027-02-26&locale=ko-KR&currency=JPY&market=KR"
+      }
+    },
+    {
+      "id": "{bl}:202612210306*D*ICN*NGO*20270203*wpm_*7C|202612210306*D*NGO*ICN*20270203*wpm_*7C",
+      "departure": "2027-02-03",
+      "return": "2027-02-03",
+      "direct": true,
+      "airlines": [
+        "제주항공"
+      ],
+      "prices": {
+        "KRW": 295927,
+        "JPY": 35859
+      },
+      "baggage": "unknown",
+      "links": {
+        "KRW": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=NGO&outboundDate=2027-02-03&cabinclass=economy&inboundDate=2027-02-03&locale=ko-KR&currency=KRW&market=KR",
+        "JPY": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=NGO&outboundDate=2027-02-03&cabinclass=economy&inboundDate=2027-02-03&locale=ko-KR&currency=JPY&market=KR"
+      }
+    }
+  ]
+}

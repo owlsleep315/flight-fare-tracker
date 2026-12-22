@@ -7,6 +7,18 @@ const config=JSON.parse(await readFile('config.json','utf8'));
 const observations=await Promise.all((await readdir('data/observations')).filter(n=>n.endsWith('.json')).map(async n=>JSON.parse(await readFile('data/observations/'+n,'utf8'))));
 const quote=(id,depart,ret,krw,jpy=1000,direct=true)=>({id,departure:depart,return:ret,direct,airlines:['Test'],prices:{KRW:krw,JPY:jpy}});
 const observation=(date,quotes,at=date+'T09:00:00+09:00')=>({schemaVersion:1,id:date+'-NGO',date,observedAt:at,destination:'NGO',origin:'ICN',status:'ok',quotes});
+test('확장 범위는 월 경계 후보를 허용하고 과거 계열 및 불완전 조회를 분리한다',()=>{
+  const c={...config,rangeMode:true};
+  const jan={...observation('2026-12-22',[quote('cross','2027-01-30','2027-02-03',100),quote('early','2027-01-13','2027-01-20',1)]),searchMonth:'2027-01',collectionScope:'jan-feb-2027'};
+  const feb={...jan,searchMonth:'2027-02',quotes:[quote('feb','2027-02-20','2027-02-25',80),quote('late','2027-02-27','2027-03-03',1)]};
+  assert.equal(bestQuotes(jan,c)[0].id,'cross');
+  assert.equal(dailyRecords([jan],c)[0].best.length,0);
+  const old=observation('2026-12-21',[quote('old','2027-01-15','2027-01-20',1)]);
+  const records=dailyRecords([old,jan,feb],c);
+  assert.equal(records.length,1);assert.equal(records[0].best[0].id,'feb');
+  assert.equal(dailyRecords([jan,{...feb,status:'error',error:'timeout',quotes:[]}],c)[0].status,'error');
+  assert.equal(dailyRecords([jan,feb],config)[0].searchMonth,'2027-01');
+});
 test('전체 데이터 계약과 가격 단위를 검증한다',()=>{for(const o of observations)assert.equal(validate(o,config),o);});
 test('3박 미만, 14박 이상, 월 밖 일정은 제외하고 동률은 짧은 순서',()=>{
   const o=observation('2026-11-03',[quote('short','2027-01-01','2027-01-03',10),quote('long','2027-01-01','2027-01-15',20),quote('out','2027-01-30','2027-02-03',30),quote('7','2027-01-13','2027-01-20',100),quote('6','2027-01-13','2027-01-19',100)]);

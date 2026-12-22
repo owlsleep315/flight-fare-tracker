@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#f7f8fa">
-  <meta name="description" content="인천에서 나고야·삿포로로. 2027년 1월 항공권 후보 최저가와 매일의 가격 변화를 기록합니다.">
-  <title>farelog — 1월 일본 항공권 기록</title>
+  <meta name="description" content="인천에서 나고야·삿포로로. 2027년 1~2월 항공권 후보 최저가와 매일의 가격 변화를 기록합니다.">
+  <title>farelog — 1~2월 일본 항공권 기록</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="./style.css">
   <script type="module" src="./app.js"></script>
 </head>
@@ -16,11 +16,11 @@
   </div></header>
   <main class="shell" id="main">
     <section class="intro">
-      <div><p class="eyebrow"><span></span> JANUARY 2027 · JAPAN</p><h1>좋은 가격에,<br class="mobile-break"> 겨울 일본으로.</h1><p class="subtitle">매일 쌓이는 항공권 가격, 여행하기 좋은 순간을 찾아요.</p></div>
+      <div><p class="eyebrow"><span></span> JAN–FEB 2027 · JAPAN</p><h1>좋은 가격에,<br class="mobile-break"> 겨울 일본으로.</h1><p class="subtitle">매일 쌓이는 항공권 가격, 여행하기 좋은 순간을 찾아요.</p></div>
       <div class="trip-stamp" aria-hidden="true"><span>ICN</span><svg width="76" height="24" viewBox="0 0 76 24"><path d="M0 12h76" stroke="#c7d5ee" stroke-dasharray="3 4"/><path d="m37 3 7 7 12 2-12 2-7 7 1-8-9-1 9-1z" fill="#3182f6"/></svg><span>JAPAN</span><small>새로운 여행의 시작</small></div>
     </section>
     <section class="toolbar" aria-label="조회 기준">
-      <div class="criteria" id="criteria">인천 출발 · 성인 1명 · 왕복</div>
+      <label>비교 범위 <select id="scope"><option value="expanded">1/14~2/28 · 월 경계 미조회</option><option value="legacy">기존 1월 전체 기록</option></select></label><div class="criteria" id="criteria">인천 출발 · 성인 1명 · 왕복</div>
       <label class="switch-label"><input id="direct" type="checkbox"><span class="switch" aria-hidden="true"></span>직항 후보만</label>
     </section>
     <div id="loading" class="loading" role="status">항공권 기록을 불러오고 있어요…</div>

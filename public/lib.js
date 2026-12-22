@@ -6,7 +6,7 @@ export const money = (value, currency) => value == null ? '미조회' : new Intl
 export const difference = (value, before) => value == null || before == null || before === 0 ? null : { amount: value - before, percent: (value - before) / before * 100 };
 export function eligible(quote, config, directOnly = false) {
   const duration = nights(quote.departure, quote.return);
-  return quote.departure.startsWith(config.travelMonth) && quote.return.startsWith(config.travelMonth)
+  return (config.rangeMode ? quote.departure >= config.departureFrom && quote.return <= config.returnThrough : quote.departure.startsWith(config.travelMonth) && quote.return.startsWith(config.travelMonth))
     && duration >= config.minNights && duration <= config.maxNights && (!directOnly || quote.direct);
 }
 export function bestQuotes(observation, config, directOnly = false) {
@@ -16,6 +16,21 @@ export function bestQuotes(observation, config, directOnly = false) {
   return sorted.filter(q => q.prices.KRW === sorted[0]?.prices.KRW);
 }
 export function dailyRecords(observations, config, directOnly = false) {
+  if (config.rangeMode) {
+    const groups = new Map();
+    for (const o of [...observations].filter(o => o.collectionScope === 'jan-feb-2027').sort((a,b)=>Date.parse(a.observedAt)-Date.parse(b.observedAt))) {
+      const key=o.date+o.destination;
+      if(!groups.has(key))groups.set(key,new Map());
+      groups.get(key).set(o.searchMonth,o);
+    }
+    return [...groups.values()].map(months=>{
+      const parts=[...months.values()], last=parts.at(-1);
+      const complete=config.searchMonths.every(m=>months.get(m)?.status==='ok');
+      const merged={...last,id:parts.map(o=>o.id).join('_'),quotes:complete?parts.flatMap(o=>o.quotes):[],status:complete?'ok':'error',error:complete?undefined:'월별 조회 일부 미확인',partial:true};
+      return {...merged,best:bestQuotes(merged,config,directOnly)};
+    }).sort((a,b)=>a.date.localeCompare(b.date)||a.destination.localeCompare(b.destination));
+  }
+  observations=observations.filter(o=>!o.searchMonth || o.searchMonth===config.travelMonth);
   const map = new Map();
   for (const o of [...observations].sort((a,b) => Date.parse(a.observedAt) - Date.parse(b.observedAt))) map.set(o.date + o.destination, o);
   return [...map.values()].map(o => ({ ...o, best: bestQuotes(o, config, directOnly) })).sort((a,b) => a.date.localeCompare(b.date) || a.destination.localeCompare(b.destination));

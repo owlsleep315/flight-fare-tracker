@@ -4,7 +4,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const dateLabel = d => `${Number(d.slice(5,7))}.${Number(d.slice(8))}`;
 const itinerary = q => `${dateLabel(q.departure)} — ${dateLabel(q.return)}`;
 const yen = n => n == null ? '엔화 미조회' : `¥${n.toLocaleString('ko-KR')}`;
-const state = { currency:'KRW', period:'7', city:'all', directOnly:false, data:null };
+const state = { scope:'expanded', currency:'KRW', period:'7', city:'all', directOnly:false, data:null };
 let records = [];
 $('#source-link').href = SOURCE;
 function changeHTML(delta, expanded = false) {
@@ -69,7 +69,9 @@ function renderRows() {
 }
 function render() {
   if(!state.data)return;
-  records=dailyRecords(state.data.observations,state.data.config,state.directOnly);
+  const c=state.data.config;
+  records=dailyRecords(state.data.observations,{...c,rangeMode:state.scope==='expanded'},state.directOnly);
+  $('#criteria').textContent=state.scope==='expanded'?'2027.1.14~2.28 · 3~13박 · 월 경계 미조회':'기존 1월 전체 · 3~13박';
   if (!records.length) { $('#updated').textContent='아직 조회 기록이 없어요';$('#cards').innerHTML='<p class="empty">첫 번째 조회 파일을 추가해 주세요.</p>';$('#chart').innerHTML='';renderRows();return; }
   renderCards();renderChart();renderRows();
   $('#chart-detail').textContent='점을 선택하면 해당 날짜의 가격을 볼 수 있어요.';
@@ -89,7 +91,7 @@ async function loadData() {
     state.data=data;
     const c=data.config;
     $('#criteria').textContent=`인천 ICN 출발 · 성인 ${c.adults}명 · 일반석 왕복 · ${c.minNights}–${c.maxNights}박 · 1월 내 출국·귀국`;
-    $('#methodology').textContent=`${c.travelMonth} 여행, ICN–NGO·CTS 왕복, 성인 ${c.adults}명 일반석. 출국일과 귀국일 차이가 ${c.minNights}–${c.maxNights}일인 후보를 비교합니다. 경유편은 실제 도착일에 따라 체류 박수가 달라질 수 있습니다. 동률이면 짧은 일정, 빠른 출발 순으로 대표 일정을 표시합니다. 직항 필터를 바꾸면 전체 기록을 같은 조건으로 다시 계산합니다.`;
+    $('#methodology').textContent=`1/14~2/28 확장 범위는 2026-12-22부터 별도 비교하며 1월 출국·2월 귀국은 미조회입니다. 과거 1월 전체 계열은 선택해서 볼 수 있습니다. ${c.travelMonth} 기존 여행 기록, ICN–NGO·CTS 왕복, 성인 ${c.adults}명 일반석. 출국일과 귀국일 차이가 ${c.minNights}–${c.maxNights}일인 후보를 비교합니다. 경유편은 실제 도착일에 따라 체류 박수가 달라질 수 있습니다. 동률이면 짧은 일정, 빠른 출발 순으로 대표 일정을 표시합니다. 직항 필터를 바꾸면 전체 기록을 같은 조건으로 다시 계산합니다.`;
     render();$('#content').hidden=false;
   } catch(error) { console.error(error);$('#error').hidden=false; }
   finally { $('#loading').hidden=true; }
@@ -97,6 +99,7 @@ async function loadData() {
 for(const [attribute,key] of [['currency','currency'],['period','period'],['city','city']]) document.querySelectorAll(`[data-${attribute}]`).forEach(button=>button.addEventListener('click',()=>{
   state[key]=button.dataset[attribute];document.querySelectorAll(`[data-${attribute}]`).forEach(b=>{b.classList.toggle('active',b===button);b.setAttribute('aria-pressed',String(b===button));});render();
 }));
+$('#scope').addEventListener('change',e=>{state.scope=e.target.value;render();});
 $('#direct').addEventListener('change',e=>{state.directOnly=e.target.checked;render();});
 $('#retry').addEventListener('click',loadData);
 $('#export').addEventListener('click',()=>{
