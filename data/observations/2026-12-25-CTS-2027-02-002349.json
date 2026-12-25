@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-25-CTS-2027-02-002349",
+  "date": "2026-12-25",
+  "observedAt": "2026-12-25T00:23:49.286Z",
+  "timePrecision": "second",
+  "origin": "ICN",
+  "destination": "CTS",
+  "status": "ok",
+  "provenance": "skyscanner-monthly",
+  "coverage": "returned-candidates",
+  "source": "Skyscanner",
+  "searchMonth": "2027-02",
+  "collectionScope": "jan-feb-2027",
+  "crossMonthCoverage": "not-queried",
+  "evidence": [
+    "data/evidence/2026-12-25-CTS-2027-02-002349-KRW.json",
+    "data/evidence/2026-12-25-CTS-2027-02-002349-JPY.json"
+  ],
+  "quotes": [
+    {
+      "id": "{bl}:202612242340*D*ICN*CTS*20270217*skap*TW|202612242340*D*CTS*ICN*20270225*skap*YP",
+      "departure": "2027-02-17",
+      "return": "2027-02-25",
+      "direct": true,
+      "airlines": [
+        "Trinity Airways",
+        "Air Premia"
+      ],
+      "prices": {
+        "KRW": 365224,
+        "JPY": 44324
+      },
+      "baggage": "unknown",
+      "links": {
+        "KRW": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-02-17&cabinclass=economy&inboundDate=2027-02-25&locale=ko-KR&currency=KRW&market=KR",
+        "JPY": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-02-17&cabinclass=economy&inboundDate=2027-02-25&locale=ko-KR&currency=JPY&market=KR"
+      }
+    },
+    {
+      "id": "{bl}:202612242022*D*ICN*CTS*20270224*trkr*TW|202612242022*D*CTS*ICN*20270225*trkr*YP",
+      "departure": "2027-02-24",
+      "return": "2027-02-25",
+      "direct": true,
+      "airlines": [
+        "Trinity Airways",
+        "Air Premia"
+      ],
+      "prices": {
+        "KRW": 365495,
+        "JPY": 44370
+      },
+      "baggage": "unknown",
+      "links": {
+        "KRW": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-02-24&cabinclass=economy&inboundDate=2027-02-25&locale=ko-KR&currency=KRW&market=KR",
+        "JPY": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-02-24&cabinclass=economy&inboundDate=2027-02-25&locale=ko-KR&currency=JPY&market=KR"
+      }
+    },
+    {
+      "id": "{bl}:202612242348*D*ICN*CTS*20270202*wpm_*7C|202612242348*D*CTS*ICN*20270204*wpm_*YP",
+      "departure": "2027-02-02",
+      "return": "2027-02-04",
+      "direct": true,
+      "airlines": [
+        "제주항공",
+        "Air Premia"
+      ],
+      "prices": {
+        "KRW": 370594,
+        "JPY": 44989
+      },
+      "baggage": "unknown",
+      "links": {
+        "KRW": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-02-02&cabinclass=economy&inboundDate=2027-02-04&locale=ko-KR&currency=KRW&market=KR",
+        "JPY": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-02-02&cabinclass=economy&inboundDate=2027-02-04&locale=ko-KR&currency=JPY&market=KR"
+      }
+    },
+    {
+      "id": "{bl}:202612240548*D*ICN*CTS*20270201*trkr*7C|202612240548*D*CTS*ICN*20270225*trkr*YP",
+      "departure": "2027-02-01",
+      "return": "2027-02-25",
+      "direct": true,
+      "airlines": [
+        "제주항공",
+        "Air Premia"
+      ],
+      "prices": {
+        "KRW": 372579,
+        "JPY": 45230
+      },
+      "baggage": "unknown",
+      "links": {
+        "KRW": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-02-01&cabinclass=economy&inboundDate=2027-02-25&locale=ko-KR&currency=KRW&market=KR",
+        "JPY": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-02-01&cabinclass=economy&inboundDate=2027-02-25&locale=ko-KR&currency=JPY&market=KR"
+      }
+    },
+    {
+      "id": "{bl}:202612242342*D*ICN*CTS*20270222*wpm_*7C|202612242342*D*CTS*ICN*20270225*wpm_*YP",
+      "departure": "2027-02-22",
+      "return": "2027-02-25",
+      "direct": true,
+      "airlines": [
+        "제주항공",
+        "Air Premia"
+      ],
+      "prices": {
+        "KRW": 377307,
+        "JPY": null
+      },
+      "baggage": "unknown",
+      "links": {
+        "KRW": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-02-22&cabinclass=economy&inboundDate=2027-02-25&locale=ko-KR&currency=KRW&market=KR"
+      }
+    },
+    {
+      "id": "{bl}:202612241840*D*ICN*CTS*20270203*wpm_*7C|202612241840*D*CTS*ICN*20270204*wpm_*YP",
+      "departure": "2027-02-03",
+      "return": "2027-02-04",
+      "direct": true,
+      "airlines": [
+        "제주항공",
+        "Air Premia"
+      ],
+      "prices": {
+        "KRW": 379206,
+        "JPY": null
+      },
+      "baggage": "unknown",
+      "links": {
+        "KRW": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-02-03&cabinclass=economy&inboundDate=2027-02-04&locale=ko-KR&currency=KRW&market=KR"
+      }
+    },
+    {
+      "id": "{bl}:202612241453*D*ICN*CTS*20270223*gtkr*LJ|202612241453*D*CTS*ICN*20270225*gtkr*YP",
+      "departure": "2027-02-23",
+      "return": "2027-02-25",
+      "direct": true,
+      "airlines": [
+        "진에어",
+        "Air Premia"
+      ],
+      "prices": {
+        "KRW": 382520,
+        "JPY": null
+      },
+      "baggage": "unknown",
+      "links": {
+        "KRW": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-02-23&cabinclass=economy&inboundDate=2027-02-25&locale=ko-KR&currency=KRW&market=KR"
+      }
+    },
+    {
+      "id": "{bl}:202612242339*D*ICN*CTS*20270202*trkr*7C|202612242339*D*CTS*ICN*20270206*trkr*TW",
+      "departure": "2027-02-02",
+      "return": "2027-02-06",
+      "direct": true,
+      "airlines": [
+        "제주항공",
+        "Trinity Airways"
+      ],
+      "prices": {
+        "KRW": 382706,
+        "JPY": null
+      },
+      "baggage": "unknown",
+      "links": {
+        "KRW": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-02-02&cabinclass=economy&inboundDate=2027-02-06&locale=ko-KR&currency=KRW&market=KR"
+      }
+    }
+  ]
+}

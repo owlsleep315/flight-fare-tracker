@@ -1,0 +1,334 @@
+{
+  "quotes": [
+    {
+      "quote_id": "{bl}:202612250016*D*ICN*CTS*20270222*trkr*7C|202612250016*D*CTS*ICN*20270223*trkr*7C",
+      "min_price": {
+        "amount": "40922",
+        "unit": "PRICE_UNIT_WHOLE"
+      },
+      "is_direct": true,
+      "trip_duration_days": 1,
+      "outbound_leg": {
+        "origin_entity_id": "95673659",
+        "destination_entity_id": "128668447",
+        "departure_date_time": {
+          "year": 2027,
+          "month": 2,
+          "day": 22
+        },
+        "carrier_id": "-32179"
+      },
+      "inbound_leg": {
+        "origin_entity_id": "128668447",
+        "destination_entity_id": "95673659",
+        "departure_date_time": {
+          "year": 2027,
+          "month": 2,
+          "day": 23
+        },
+        "carrier_id": "-32179"
+      }
+    },
+    {
+      "quote_id": "{bl}:202612250016*D*ICN*CTS*20270222*wpm_*7C|202612250016*D*CTS*ICN*20270225*wpm_*YP",
+      "min_price": {
+        "amount": "43387",
+        "unit": "PRICE_UNIT_WHOLE"
+      },
+      "is_direct": true,
+      "trip_duration_days": 3,
+      "outbound_leg": {
+        "origin_entity_id": "95673659",
+        "destination_entity_id": "128668447",
+        "departure_date_time": {
+          "year": 2027,
+          "month": 2,
+          "day": 22
+        },
+        "carrier_id": "-32179"
+      },
+      "inbound_leg": {
+        "origin_entity_id": "128668447",
+        "destination_entity_id": "95673659",
+        "departure_date_time": {
+          "year": 2027,
+          "month": 2,
+          "day": 25
+        },
+        "carrier_id": "-30750"
+      }
+    },
+    {
+      "quote_id": "{bl}:202612242340*D*ICN*CTS*20270217*skap*TW|202612242340*D*CTS*ICN*20270225*skap*YP",
+      "min_price": {
+        "amount": "44324",
+        "unit": "PRICE_UNIT_WHOLE"
+      },
+      "is_direct": true,
+      "trip_duration_days": 8,
+      "outbound_leg": {
+        "origin_entity_id": "95673659",
+        "destination_entity_id": "128668447",
+        "departure_date_time": {
+          "year": 2027,
+          "month": 2,
+          "day": 17
+        },
+        "carrier_id": "-31731"
+      },
+      "inbound_leg": {
+        "origin_entity_id": "128668447",
+        "destination_entity_id": "95673659",
+        "departure_date_time": {
+          "year": 2027,
+          "month": 2,
+          "day": 25
+        },
+        "carrier_id": "-30750"
+      }
+    },
+    {
+      "quote_id": "{bl}:202612242022*D*ICN*CTS*20270224*trkr*TW|202612242022*D*CTS*ICN*20270225*trkr*YP",
+      "min_price": {
+        "amount": "44370",
+        "unit": "PRICE_UNIT_WHOLE"
+      },
+      "is_direct": true,
+      "trip_duration_days": 1,
+      "outbound_leg": {
+        "origin_entity_id": "95673659",
+        "destination_entity_id": "128668447",
+        "departure_date_time": {
+          "year": 2027,
+          "month": 2,
+          "day": 24
+        },
+        "carrier_id": "-31731"
+      },
+      "inbound_leg": {
+        "origin_entity_id": "128668447",
+        "destination_entity_id": "95673659",
+        "departure_date_time": {
+          "year": 2027,
+          "month": 2,
+          "day": 25
+        },
+        "carrier_id": "-30750"
+      }
+    },
+    {
+      "quote_id": "{bl}:202612250001*D*ICN*CTS*20270201*wpm_*7C|202612250001*D*CTS*ICN*20270204*wpm_*YP",
+      "min_price": {
+        "amount": "44975",
+        "unit": "PRICE_UNIT_WHOLE"
+      },
+      "is_direct": true,
+      "trip_duration_days": 3,
+      "outbound_leg": {
+        "origin_entity_id": "95673659",
+        "destination_entity_id": "128668447",
+        "departure_date_time": {
+          "year": 2027,
+          "month": 2,
+          "day": 1
+        },
+        "carrier_id": "-32179"
+      },
+      "inbound_leg": {
+        "origin_entity_id": "128668447",
+        "destination_entity_id": "95673659",
+        "departure_date_time": {
+          "year": 2027,
+          "month": 2,
+          "day": 4
+        },
+        "carrier_id": "-30750"
+      }
+    },
+    {
+      "quote_id": "{bl}:202612242348*D*ICN*CTS*20270202*wpm_*7C|202612242348*D*CTS*ICN*20270204*wpm_*YP",
+      "min_price": {
+        "amount": "44989",
+        "unit": "PRICE_UNIT_WHOLE"
+      },
+      "is_direct": true,
+      "trip_duration_days": 2,
+      "outbound_leg": {
+        "origin_entity_id": "95673659",
+        "destination_entity_id": "128668447",
+        "departure_date_time": {
+          "year": 2027,
+          "month": 2,
+          "day": 2
+        },
+        "carrier_id": "-32179"
+      },
+      "inbound_leg": {
+        "origin_entity_id": "128668447",
+        "destination_entity_id": "95673659",
+        "departure_date_time": {
+          "year": 2027,
+          "month": 2,
+          "day": 4
+        },
+        "carrier_id": "-30750"
+      }
+    },
+    {
+      "quote_id": "{bl}:202612240548*D*ICN*CTS*20270201*trkr*7C|202612240548*D*CTS*ICN*20270225*trkr*YP",
+      "min_price": {
+        "amount": "45230",
+        "unit": "PRICE_UNIT_WHOLE"
+      },
+      "is_direct": true,
+      "trip_duration_days": 24,
+      "outbound_leg": {
+        "origin_entity_id": "95673659",
+        "destination_entity_id": "128668447",
+        "departure_date_time": {
+          "year": 2027,
+          "month": 2,
+          "day": 1
+        },
+        "carrier_id": "-32179"
+      },
+      "inbound_leg": {
+        "origin_entity_id": "128668447",
+        "destination_entity_id": "95673659",
+        "departure_date_time": {
+          "year": 2027,
+          "month": 2,
+          "day": 25
+        },
+        "carrier_id": "-30750"
+      }
+    },
+    {
+      "quote_id": "{bl}:202612250010*D*ICN*CTS*20270219*trkr*LJ|202612250010*D*CTS*ICN*20270223*trkr*7C",
+      "min_price": {
+        "amount": "45874",
+        "unit": "PRICE_UNIT_WHOLE"
+      },
+      "is_direct": true,
+      "trip_duration_days": 4,
+      "outbound_leg": {
+        "origin_entity_id": "95673659",
+        "destination_entity_id": "128668447",
+        "departure_date_time": {
+          "year": 2027,
+          "month": 2,
+          "day": 19
+        },
+        "carrier_id": "-32161"
+      },
+      "inbound_leg": {
+        "origin_entity_id": "128668447",
+        "destination_entity_id": "95673659",
+        "departure_date_time": {
+          "year": 2027,
+          "month": 2,
+          "day": 23
+        },
+        "carrier_id": "-32179"
+      }
+    }
+  ],
+  "carriers": [
+    {
+      "carrier_id": "-30750",
+      "name": "Air Premia",
+      "iata": "YP",
+      "image_url": "https://logos.skyscnr.com/images/airlines/0_.png"
+    },
+    {
+      "carrier_id": "-32161",
+      "name": "Jin Air",
+      "iata": "LJ",
+      "image_url": "https://logos.skyscnr.com/images/airlines/LJ.png"
+    },
+    {
+      "carrier_id": "-32179",
+      "name": "Jeju Air",
+      "iata": "7C",
+      "image_url": "https://logos.skyscnr.com/images/airlines/78.png"
+    },
+    {
+      "carrier_id": "-31731",
+      "name": "Trinity Airways",
+      "iata": "TW",
+      "image_url": "https://logos.skyscnr.com/images/airlines/9R.png"
+    }
+  ],
+  "places": [
+    {
+      "entity_id": "27537553",
+      "parent_id": "29475330",
+      "name": "삿포로",
+      "iata": "SPK"
+    },
+    {
+      "entity_id": "27538638",
+      "parent_id": "29475329",
+      "name": "서울",
+      "iata": "SEL"
+    },
+    {
+      "entity_id": "128668447",
+      "parent_id": "27537553",
+      "name": "삿포로치토세",
+      "iata": "CTS"
+    },
+    {
+      "entity_id": "95673659",
+      "parent_id": "27538638",
+      "name": "인천 국제",
+      "iata": "ICN"
+    }
+  ],
+  "search_params": {
+    "origin": "ICN",
+    "destination": "CTS",
+    "month": 2,
+    "year": 2027,
+    "locale": "ko-KR",
+    "currency": "JPY",
+    "market": "KR",
+    "is_return": true
+  },
+  "referral_links": {
+    "flight_day_view": [
+      {
+        "quote_id": "{bl}:202612250016*D*ICN*CTS*20270222*trkr*7C|202612250016*D*CTS*ICN*20270223*trkr*7C",
+        "url": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-02-22&cabinclass=economy&inboundDate=2027-02-23&locale=ko-KR&currency=JPY&market=KR"
+      },
+      {
+        "quote_id": "{bl}:202612250016*D*ICN*CTS*20270222*wpm_*7C|202612250016*D*CTS*ICN*20270225*wpm_*YP",
+        "url": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-02-22&cabinclass=economy&inboundDate=2027-02-25&locale=ko-KR&currency=JPY&market=KR"
+      },
+      {
+        "quote_id": "{bl}:202612242340*D*ICN*CTS*20270217*skap*TW|202612242340*D*CTS*ICN*20270225*skap*YP",
+        "url": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-02-17&cabinclass=economy&inboundDate=2027-02-25&locale=ko-KR&currency=JPY&market=KR"
+      },
+      {
+        "quote_id": "{bl}:202612242022*D*ICN*CTS*20270224*trkr*TW|202612242022*D*CTS*ICN*20270225*trkr*YP",
+        "url": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-02-24&cabinclass=economy&inboundDate=2027-02-25&locale=ko-KR&currency=JPY&market=KR"
+      },
+      {
+        "quote_id": "{bl}:202612250001*D*ICN*CTS*20270201*wpm_*7C|202612250001*D*CTS*ICN*20270204*wpm_*YP",
+        "url": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-02-01&cabinclass=economy&inboundDate=2027-02-04&locale=ko-KR&currency=JPY&market=KR"
+      },
+      {
+        "quote_id": "{bl}:202612242348*D*ICN*CTS*20270202*wpm_*7C|202612242348*D*CTS*ICN*20270204*wpm_*YP",
+        "url": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-02-02&cabinclass=economy&inboundDate=2027-02-04&locale=ko-KR&currency=JPY&market=KR"
+      },
+      {
+        "quote_id": "{bl}:202612240548*D*ICN*CTS*20270201*trkr*7C|202612240548*D*CTS*ICN*20270225*trkr*YP",
+        "url": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-02-01&cabinclass=economy&inboundDate=2027-02-25&locale=ko-KR&currency=JPY&market=KR"
+      },
+      {
+        "quote_id": "{bl}:202612250010*D*ICN*CTS*20270219*trkr*LJ|202612250010*D*CTS*ICN*20270223*trkr*7C",
+        "url": "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=ICN&destination=CTS&outboundDate=2027-02-19&cabinclass=economy&inboundDate=2027-02-23&locale=ko-KR&currency=JPY&market=KR"
+      }
+    ]
+  }
+}
